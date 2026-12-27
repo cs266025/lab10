@@ -1,119 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <link href="styles.css" rel="stylesheet">
-        <title> 10th Lab </title>
-    </head>
-    <body>
+<head>
+    <link href="styles.css" rel="stylesheet">
+    <title>10th Lab</title>
+</head>
+<body>
+    <input type="checkbox" id="dark-mode-toggle">
+    <div class="page-wrapper">
         <header>
-            <!-- Top area - Personal info -->
+            <label for="dark-mode-toggle" class="theme-btn">🌙 / ☀️</label>
+
             <section id="personal-info">
                 <div class="profile-container">
                     <img src="pic.jpg" id="profile-photo">
                     <address id="myAddress">
-                        <h2> Maria Papatzimopoulou </h2>
+                        <h2>Maria Papatzimopoulou</h2>
                         👤 Undergraduate student <br>
                         🎓 Department of Computer Science &amp; Engineering <br>
                         📍 University of Ioannina <br>
-                        ✉️ <a href="mailto:cs06025@uoi.gr "> cs06025@uoi.gr </a>
+                        ✉️ <a href="mailto:cs06025@uoi.gr">cs06025@uoi.gr</a>
                     </address>
                 </div>
             </section>
 
             <hr>
 
-            <!-- Navigation menu -->
-            <nav class="main-navigation"> 
+            <nav class="main-navigation">
                 <a href="index.html">🏠️ Home</a>
-                <a href="courses.html"> Courses </a>
-                <a href="projects.html"> Projects </a>
-                <a href="skills.html"> Skills </a>
-                <a href="interests.html"> Interests </a>
+                <a href="courses.html">Courses</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="interests.html">Interests</a>
             </nav>
         </header>
-        <!-- Up to this line, all files must have the same code -->
 
         <main>
-            <home> 🏠️Home
-                <section>
-                    <p> Welcome to my web page! </p>
-                   
-                 </section>
-            
-            </home>
-            <section id="courses.html">
-                <h2 class="highlighted"> Courses </h2>
+            <section id="home">
+                <h2 class="highlighted">Home</h2>
+                <p>Welcome to my web page!</p>
+            </section>
+
+            <section id="courses">
+                <h2 class="highlighted">Courses</h2>
                 <ul>
-                    <li>
-                        First Semester Courses
-                    	<ul>
-                    		<li> MYY104 Linear Algebra </li>
-                    		<li> MYY105 Introduction to Programming </li>
-                    		<li> MYY106 Introduction to Computer Science </li>
-                    	</ul>
-                    </li>
-                    <li>
-                        Second Semester Courses
+                    <li><b>First Semester Courses</b>
                         <ul>
-                            <li> ... </li>
+                            <li>MYY101 - English for Computer Science</li>
+                            <li>MYY102 - Calculus I</li>
+                            <li>MYY103 - General Physics</li>
+                            <li>MYY104 - Linear Algebra</li>
+                            <li>MYY105 - Introduction to Programming</li>
+                            <li>MYY106 - Introduction to Computer Science</li>
+                        </ul>
+                    </li>
+                    <li><b>Second Semester Courses</b>
+                        <ul>
+                            <li>MYY201 - English for Computer Science II</li>
+                            <li>MYY202 - Calculus II</li>
+                            <li>MYY203 - Basic Circuit Theory</li>
+                            <li>MYY204 - Discrete Mathematics I</li>
+                            <li>MYY205 - Object-Oriented Programming Techniques</li>
                         </ul>
                     </li>
                 </ul>
             </section>
 
-            <section id="projects.html">
-                <h2 class="highlighted"> Projects </h2>
+            <section id="projects">
+                <h2 class="highlighted">Projects</h2>
                 <table>
                     <tr>
-                        <th> Course </th>
-                        <th> Project </th>
-                        <th> Semester </th>
+                        <th>Course</th>
+                        <th>Project</th>
+                        <th>Semester</th>
                     </tr>
                     <tr>
-                        <td> Introduction to Computer Science </td>
-                        <td> Personal Website </td>
-                        <td> Winter 2026-2027 </td>
+                        <td>Introduction to Computer Science</td>
+                        <td>Personal Website</td>
+                        <td>Winter 2026-2027</td>
                     </tr>
                     <tr>
-                        <td> Introduction to Programming </td>
-                        <td> Python game </td>
-                        <td> Winter 2026-2027 </td>
-                    </tr>
-                    <tr>
-                        
-                        
+                        <td>Introduction to Programming</td>
+                        <td>Python game</td>
+                        <td>Winter 2026-2027</td>
                     </tr>
                 </table>
             </section>
 
-            <section id="skills.html">
-                <h2 class="highlighted"> Skills </h2>
+            <section id="skills">
+                <h2 class="highlighted">Skills</h2>
                 <ol>
-                    <li> Basic Unix commands </li>
-                    <li> Coding in Python </li>
+                    <li>Basic Unix commands</li>
+                    <li>Coding in Python</li>
                 </ol>
             </section>
 
-            <section id="interests.html">
-                <h2 class="highlighted"> Interests </h2>
+            <section id="interests">
+                <h2 class="highlighted">Interests</h2>
                 <ul>
-                    <li> Volleyball </li>
-                    
+                    <li>Volleyball</li>
                 </ul>
             </section>
         </main>
 
         <footer>
-            <div style="text-align: center;">
-                <p>&copy; 2026 Name Surname. All rights reserved.</p>
-                <!-- If you don't want the text bellow to appear, put it in comments like this one. -->
-                <p>This website is created for educational purposes.
-                    <span style="color: #800000; font-weight: bold;">
-                        All information is provided for demonstration only.
-                    </span>
-                </p>
-            </div>
+            <p>&copy; 2026 Maria Papatzimopoulou. All rights reserved.</p>
+            <p>This website is created for educational purposes. <b>All information is provided for demonstration only.</b></p>
         </footer>
-    </body>
+    </div>
+
+    <script>
+        const toggle = document.getElementById("dark-mode-toggle");
+        const btn = document.querySelector(".theme-btn");
+
+        if (localStorage.getItem("theme") === "dark") {
+            toggle.checked = true;
+        }
+
+        btn.onclick = function(e) {
+            e.preventDefault();
+            toggle.checked = !toggle.checked;
+            localStorage.setItem("theme", toggle.checked ? "dark" : "light");
+        };
+    </script>
+</body>
 </html>
