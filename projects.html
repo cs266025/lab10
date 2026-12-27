@@ -3,89 +3,80 @@
     <head>
         <meta charset="UTF-8">
         <link href="styles.css" rel="stylesheet">
-        <title> 10th Lab </title>
+        <title>10th Lab - Projects</title>
     </head>
     <body>
-        <header>
-            <!-- Top area - Personal info -->
-            <section id="personal-info">
-                <div class="profile-container">
-                    <img src="pic.jpg" id="profile-photo">
-                    <address id="myAddress">
-                        <h2> Maria Papatzimopoulou </h2>
-                        👤 Undergraduate student <br>
-                        🎓 Department of Computer Science &amp; Engineering <br>
-                        📍 University of Ioannina <br>
-                        ✉️ <a href="mailto:cs06025@uoi.gr "> cs06025@uoi.gr </a>
-                    </address>
-                </div>
-            </section>
+        <input type="checkbox" id="dark-mode-toggle">
+        <div class="page-wrapper">
+            <header>
+                <label for="dark-mode-toggle" class="theme-btn">🌙 / ☀️</label>
 
-            <hr>
+                <section id="personal-info">
+                    <div class="profile-container">
+                        <img src="pic.jpg" id="profile-photo" alt="Profile Photo">
+                        <address id="myAddress">
+                            <h2>Maria Papatzimopoulou</h2>
+                            👤 Undergraduate student <br>
+                            🎓 Department of Computer Science &amp; Engineering <br>
+                            📍 University of Ioannina <br>
+                            ✉️ <a href="mailto:cs06025@uoi.gr">cs06025@uoi.gr</a>
+                        </address>
+                    </div>
+                </section>
 
-            <!-- Navigation menu -->
-            <nav class="main-navigation">
-                <a href="index.html">🏠️Home</a>
-                <a href="courses.html"> Courses </a>
-                <a href="projects.html"> Projects </a>
-                <a href="skills.html"> Skills </a>
-                <a href="interests.html"> Interests </a>
-            </nav>
-        </header>
-        
-        <main>
-            
-           
-            <section id="projects">
-                <h2 class="highlighted"> Projects </h2>
-                <table>
-                    <tr>
-                        <th> Course </th>
-                        <th> Project </th>
-                        <th> Semester </th>
-                    </tr>
-                    <tr>
-                        <td> Introduction to Computer Science </td>
-                        <td> Personal Website </td>
-                        <td> Winter 2026-2027 </td>
-                    </tr>
-                    <tr>
-                        <td> Introduction to Programming </td>
-                        <td> Python game </td>
-                        <td> Winter 2026-2027 </td>
-                    </tr>
-                   
-                                    </table>
-            </section>
+                <hr>
 
-           
-        </main>
+                <nav class="main-navigation">
+                    <a href="index.html">🏠️ Home</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="interests.html">Interests</a>
+                </nav>
+            </header>
 
-        <footer>
-            <div style="text-align: center;">
-                <p>&copy; 2026 Name Surname. All rights reserved.</p>
-                <!-- If you don't want the text bellow to appear, put it in comments like this one. -->
-                <p>This website is created for educational purposes.
-                    <span style="color: #800000; font-weight: bold;">
-                        All information is provided for demonstration only.
-                    </span>
-                </p>
-            </div>
-        </footer>
- <script>
-        const toggle = document.getElementById("dark-mode-toggle");
-        const btn = document.querySelector(".theme-btn");
+            <main>
+                <section id="projects">
+                    <h2 class="highlighted">Projects</h2>
+                    <table>
+                        <tr>
+                            <th>Course</th>
+                            <th>Project</th>
+                            <th>Semester</th>
+                        </tr>
+                        <tr>
+                            <td>Introduction to Computer Science</td>
+                            <td>Personal Website</td>
+                            <td>Winter 2026-2027</td>
+                        </tr>
+                        <tr>
+                            <td>Introduction to Programming</td>
+                            <td>Python game</td>
+                            <td>Winter 2026-2027</td>
+                        </tr>
+                    </table>
+                </section>
+            </main>
 
-        if (localStorage.getItem("theme") === "dark") {
-            toggle.checked = true;
-        }
+            <footer>
+                <p>&copy; 2026 Maria Papatzimopoulou. All rights reserved.</p>
+                <p>This website is created for educational purposes. <b>All information is provided for demonstration only.</b></p>
+            </footer>
+        </div>
 
-        btn.onclick = function(e) {
-            e.preventDefault();
-            toggle.checked = !toggle.checked;
-            localStorage.setItem("theme", toggle.checked ? "dark" : "light");
-        };
-    </script>
+        <script>
+            const toggle = document.getElementById("dark-mode-toggle");
+            const btn = document.querySelector(".theme-btn");
 
-</body>
+            if (localStorage.getItem("theme") === "dark") {
+                toggle.checked = true;
+            }
+
+            btn.onclick = function(e) {
+                e.preventDefault();
+                toggle.checked = !toggle.checked;
+                localStorage.setItem("theme", toggle.checked ? "dark" : "light");
+            };
+        </script>
+    </body>
 </html>
