@@ -25,23 +25,16 @@
 
             <!-- Navigation menu -->
             <nav class="main-navigation">
-                <a href="index.html">🏠️ Home</a>
+                <a href="index.html">🏠️Home</a>
                 <a href="courses.html"> Courses </a>
                 <a href="projects.html"> Projects </a>
                 <a href="skills.html"> Skills </a>
                 <a href="interests.html"> Interests </a>
             </nav>
         </header>
-        <!-- Up to this line, all files must have the same code -->
-
+        
         <main>
-            <home> 🏠️Home
-                <section>
-                    <p> Welcome to my web page! </p>
-                    <p> It is currently under construction. </p>
-                 </section>
             
-            </home>
            
             <section id="projects">
                 <h2 class="highlighted"> Projects </h2>
@@ -61,12 +54,8 @@
                         <td> Python game </td>
                         <td> Winter 2026-2027 </td>
                     </tr>
-                    <tr>
-                        <td> Computer Graphics </td>
-                        <td> 3D Game </td>
-                        <td> Future work </td>
-                    </tr>
-                </table>
+                   
+                                    </table>
             </section>
 
            
@@ -83,5 +72,20 @@
                 </p>
             </div>
         </footer>
-    </body>
+ <script>
+        const toggle = document.getElementById("dark-mode-toggle");
+        const btn = document.querySelector(".theme-btn");
+
+        if (localStorage.getItem("theme") === "dark") {
+            toggle.checked = true;
+        }
+
+        btn.onclick = function(e) {
+            e.preventDefault();
+            toggle.checked = !toggle.checked;
+            localStorage.setItem("theme", toggle.checked ? "dark" : "light");
+        };
+    </script>
+
+</body>
 </html>
