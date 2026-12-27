@@ -1,82 +1,243 @@
-/* General styling */
+
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #EBC7E1;
-    color: #000000;
-    margin: 100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
     padding: 0;
 }
 
-/* Header */
-header {
-    background-color: #ffffff;
-    padding: 55px;
+#dark-mode-toggle {
+    display: none;
 }
 
-/* Personal information */
+/* Φωτεινή Λειτουργία (Default - Ακριβώς όπως στη φωτογραφία) */
+.page-wrapper {
+    background-color: #eef8f9;
+    color: #1c3d42;
+    min-height: 100vh;
+    padding: 25px 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header, main, footer {
+    width: 90%;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    position: relative;
+    background: linear-gradient(135deg, #d4f1f4 0%, #e4f7f8 100%);
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    border-bottom: 2px solid #b5e2e8;
+    box-shadow: 0 4px 14px rgba(19, 111, 122, 0.08);
+}
+
+/* Το εσωτερικό λευκό κουτί γύρω από τη φωτογραφία και το όνομα */
+#personal-info {
+    background-color: #ffffff;
+    padding: 20px 25px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    border-top: none;
+}
+
+/* Κουμπί εναλλαγής Σκοτεινής / Φωτεινής Λειτουργίας */
+.theme-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background-color: #ffffff;
+    color: #0e5a63;
+    border: 1.5px solid #9ad6de;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.25s ease;
+}
+
+.theme-btn:hover {
+    background-color: #1a8a98;
+    color: #ffffff;
+}
+
 .profile-container {
     display: flex;
+    flex-direction: row;
     align-items: center;
-    gap: 60px;
+    justify-content: center;
+    gap: 24px;
 }
 
 #profile-photo {
-    width: 120px;
-    height: 120px;
+    width: 105px;
+    height: 105px;
     border-radius: 50%;
-    border: 3px solid #FFFFFF;
+    object-fit: cover;
+    border: 3px solid #eef8f9;
+    box-shadow: 0 4px 10px rgba(28, 61, 66, 0.12);
 }
 
 #myAddress {
+    font-style: normal;
+    line-height: 1.6;
+    font-size: 14px;
+    text-align: left;
+}
 
+#myAddress a {
+    color: #136f7a;
 }
 
 #myAddress h2 {
-
+    color: #0e5a63;
+    margin: 0 0 6px 0;
+    font-size: 22px;
 }
 
-/* Navigation */
-.main-navigation {
+hr {
+    border: none;
+    border-top: 1px solid #cbe9ed;
+    margin: 15px 0;
+}
 
+/* Κουμπιά μενού */
+.main-navigation {
+    text-align: center;
+    font-size: 14px;
 }
 
 .main-navigation a {
-
+    display: inline-block;
+    background-color: #ffffff;
+    color: #136f7a;
+    text-decoration: none;
+    margin: 4px 6px;
+    padding: 7px 16px;
+    border-radius: 10px;
+    border: 1.5px solid #9ad6de;
+    font-weight: 600;
+    transition: all 0.25s ease;
 }
 
 .main-navigation a:hover {
-
+    background-color: #1a8a98;
+    color: #ffffff;
+    border-color: #1a8a98;
+    transform: translateY(-2px);
 }
 
-/* Main content */
-main {
-
+/* Κάτω λευκά κουτιά περιεχομένου (ίδιο πλάτος με το πάνω) */
+main section {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    border-top: 4px solid #2aa3b3;
+    box-shadow: 0 4px 14px rgba(19, 111, 122, 0.06);
 }
 
-/* Sections */
-section {
-
-}
-
-/* Section headings */
 .highlighted {
-
+    color: #0e5a63;
+    border-bottom: 2px dashed #9ad6de;
+    padding-bottom: 8px;
+    margin-top: 0;
 }
 
-/* Lists */
-ul {
-
+ul, ol, li {
+    line-height: 28px;
 }
 
-/* Tables */
-table, td, th {
-    border: 2.5px solid #000000;
+/* Πίνακας στα Projects */
+table {
+    width: 100%;
     border-collapse: collapse;
-    margin-left: 40px;
-    padding: 6px;
+    margin-top: 15px;
 }
 
-/* Footer */
-footer {
+th, td {
+    border: 1.5px solid #0e5a63;
+    padding: 10px 12px;
+    text-align: left;
+}
 
+th {
+    background-color: #d4f1f4;
+    color: #0e5a63;
+}
+
+/* Υποσέλιδο (Footer) */
+footer {
+    background-color: #d4f1f4;
+    color: #0e5a63;
+    text-align: center;
+    padding: 15px 25px;
+    margin-top: 25px;
+    border-radius: 14px;
+    border-top: 2px solid #b5e2e8;
+    font-size: 13px;
+}
+
+/* --- ΣΚΟΤΕΙΝΗ ΛΕΙΤΟΥΡΓΙΑ (DARK MODE) --- */
+#dark-mode-toggle:checked + .page-wrapper {
+    background-color: #0d1f22;
+    color: #d4f1f4;
+}
+
+#dark-mode-toggle:checked + .page-wrapper header {
+    background: linear-gradient(135deg, #132e33 0%, #193b42 100%);
+    border-bottom-color: #26565f;
+}
+
+#dark-mode-toggle:checked + .page-wrapper #personal-info,
+#dark-mode-toggle:checked + .page-wrapper main section {
+    background-color: #142c30;
+    color: #d4f1f4;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+#dark-mode-toggle:checked + .page-wrapper #myAddress h2,
+#dark-mode-toggle:checked + .page-wrapper .highlighted,
+#dark-mode-toggle:checked + .page-wrapper #myAddress a {
+    color: #7ee8fa;
+}
+
+#dark-mode-toggle:checked + .page-wrapper hr {
+    border-top-color: #26565f;
+}
+
+#dark-mode-toggle:checked + .page-wrapper .main-navigation a,
+#dark-mode-toggle:checked + .page-wrapper .theme-btn {
+    background-color: #1b3b40;
+    color: #7ee8fa;
+    border-color: #2c5e66;
+}
+
+#dark-mode-toggle:checked + .page-wrapper .main-navigation a:hover,
+#dark-mode-toggle:checked + .page-wrapper .theme-btn:hover {
+    background-color: #2aa3b3;
+    color: #0d1f22;
+}
+
+#dark-mode-toggle:checked + .page-wrapper th {
+    background-color: #1b3b40;
+    color: #7ee8fa;
+}
+
+#dark-mode-toggle:checked + .page-wrapper th,
+#dark-mode-toggle:checked + .page-wrapper td {
+    border-color: #38b2c2;
+}
+
+#dark-mode-toggle:checked + .page-wrapper footer {
+    background-color: #132e33;
+    color: #9ad6de;
+    border-top-color: #26565f;
 }
